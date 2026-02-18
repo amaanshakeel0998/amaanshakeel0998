@@ -24,15 +24,10 @@
 
   <h3>🌐 Socials</h3>
 
-  <p align="left">
-    <a href="https://github.com/amaanshakeel0998">
-      <img src="https://img.shields.io/badge/GitHub-1A1A1A?style=for-the-badge&logo=github&logoColor=white" />
-    </a>
-
-    <a href="https://www.instagram.com/muhammad_amaan_00?igsh=d2drb3RnaHdoMnhq">
-      <img src="https://img.shields.io/badge/Instagram-E1306C?style=for-the-badge&logo=instagram&logoColor=white" />
-    </a>
-  </p>
+<p align="left">
+<a href="https://github.com/amaanshakeel0998"><img src="https://img.shields.io/badge/GitHub-1A1A1A?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://www.instagram.com/muhammad_amaan_00/"><img src="https://img.shields.io/badge/Instagram-E1306C?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+</p>
 
   <img src="https://komarev.com/ghpvc/?username=amaanshakeel0998&style=flat-square&color=blue" alt="Profile Visit"/>
 </div>
